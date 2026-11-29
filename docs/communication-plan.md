@@ -149,7 +149,7 @@ Bảng hiển thị trạng thái (icon + chữ, theo README design-system):
 | CLAUDE.md: "data comes from an in-browser mock transport" | Đã lỗi thời; mock chỉ còn cho dev/test UI |
 | Blueprint: 9 profile chọn từ web | Profile/model do Board chọn khi khởi động runner; web chỉ ghi lại `profile_id` (Q7) |
 
-## 8. Câu hỏi: IoT đã trả lời Q1–Q6 (27/11/2026)
+## 8. Câu hỏi: IoT đã trả lời Q1–Q6 (26/11/2026)
 
 | # | Trả lời của IoT | Hệ quả cho code |
 |---|---|---|
